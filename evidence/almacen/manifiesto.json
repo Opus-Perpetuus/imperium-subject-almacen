@@ -1,0 +1,318 @@
+{
+  "id": "subject-almacen.manifiesto",
+  "ruta": "GET /manifest",
+  "esperado": "HTTP 200, `technicalId: \"subject-almacen\"`, `menu[0].id: \"almacen.root\"`",
+  "muta": "no",
+  "via": "app :3201",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "id": "SUBJECT-almacen",
+    "technicalId": "subject-almacen",
+    "name": "Almacén",
+    "version": "0.5.10",
+    "image": "ghcr.io/opus-perpetuus/subject-almacen:0.5.10",
+    "compat": {
+      "nox": ">=0.5.0",
+      "kit": "^0.5.0"
+    },
+    "api": {
+      "basePath": "/",
+      "port": 3000,
+      "healthPath": "/health"
+    },
+    "permissions": [
+      {
+        "id": "subject.almacen.unit-of-measure.read",
+        "label": "Ver Unidades de medida"
+      },
+      {
+        "id": "subject.almacen.unit-of-measure.write",
+        "label": "Editar Unidades de medida"
+      },
+      {
+        "id": "subject.almacen.products.read",
+        "label": "Ver Productos"
+      },
+      {
+        "id": "subject.almacen.products.write",
+        "label": "Editar Productos"
+      },
+      {
+        "id": "subject.almacen.inventory-stock-quant.read",
+        "label": "Ver Existencias por ubicación"
+      },
+      {
+        "id": "subject.almacen.inventory-stock-quant.write",
+        "label": "Editar Existencias por ubicación"
+      },
+      {
+        "id": "subject.almacen.inventory-internal-location.read",
+        "label": "Ver Ubicaciones internas"
+      },
+      {
+        "id": "subject.almacen.inventory-internal-location.write",
+        "label": "Editar Ubicaciones internas"
+      },
+      {
+        "id": "subject.almacen.inventory-physical-count.read",
+        "label": "Ver Conteo físico"
+      },
+      {
+        "id": "subject.almacen.inventory-physical-count.write",
+        "label": "Editar Conteo físico"
+      },
+      {
+        "id": "subject.almacen.inventory-cost-entry.read",
+        "label": "Ver Entradas de costo"
+      },
+      {
+        "id": "subject.almacen.inventory-cost-entry.write",
+        "label": "Editar Entradas de costo"
+      },
+      {
+        "id": "subject.almacen.inventory-reception.read",
+        "label": "Ver Recepciones"
+      },
+      {
+        "id": "subject.almacen.inventory-reception.write",
+        "label": "Editar Recepciones"
+      },
+      {
+        "id": "subject.almacen.pedidos.read",
+        "label": "Ver Pedidos (almacén)"
+      },
+      {
+        "id": "subject.almacen.pedidos.write",
+        "label": "Editar Pedidos (almacén)"
+      },
+      {
+        "id": "subject.almacen.pedidos-surtir.read",
+        "label": "Ver Por surtir"
+      },
+      {
+        "id": "subject.almacen.pedidos-surtir.write",
+        "label": "Editar Por surtir"
+      },
+      {
+        "id": "subject.almacen.inventory-movement.read",
+        "label": "Ver Movimientos de inventario"
+      },
+      {
+        "id": "subject.almacen.inventory-movement.write",
+        "label": "Editar Movimientos de inventario"
+      },
+      {
+        "id": "subject.almacen.inventory-lot.read",
+        "label": "Ver Lotes y series"
+      },
+      {
+        "id": "subject.almacen.inventory-lot.write",
+        "label": "Editar Lotes y series"
+      }
+    ],
+    "menu": [
+      {
+        "id": "almacen.root",
+        "label": "Almacén",
+        "order": 0,
+        "children": [
+          {
+            "id": "almacen.products",
+            "label": "Productos",
+            "pageId": "almacen.products",
+            "order": 10,
+            "path": "products",
+            "permission": "subject.almacen.products.read",
+            "icon": "document"
+          },
+          {
+            "id": "almacen.unit-of-measure",
+            "label": "Unidades de medida",
+            "pageId": "almacen.unit-of-measure",
+            "order": 15,
+            "path": "unit-of-measure",
+            "permission": "subject.almacen.unit-of-measure.read",
+            "icon": "document"
+          },
+          {
+            "id": "almacen.folder.menu-management-inventory-stock",
+            "label": "Ubicaciones y existencias",
+            "order": 20,
+            "children": [
+              {
+                "id": "almacen.inventory-internal-location",
+                "label": "Ubicaciones internas",
+                "pageId": "almacen.inventory-internal-location",
+                "order": 10,
+                "path": "inventory-internal-location",
+                "permission": "subject.almacen.inventory-internal-location.read",
+                "icon": "document"
+              },
+              {
+                "id": "almacen.inventory-stock-quant",
+                "label": "Existencias por ubicación",
+                "pageId": "almacen.inventory-stock-quant",
+                "order": 20,
+                "path": "inventory-stock-quant",
+                "permission": "subject.almacen.inventory-stock-quant.read",
+                "icon": "document"
+              },
+              {
+                "id": "almacen.inventory-lot",
+                "label": "Lotes y series",
+                "pageId": "almacen.inventory-lot",
+                "order": 25,
+                "path": "inventory-lot",
+                "permission": "subject.almacen.inventory-lot.read",
+                "icon": "document"
+              },
+              {
+                "id": "almacen.inventory-physical-count",
+                "label": "Conteo físico",
+                "pageId": "almacen.inventory-physical-count",
+                "order": 30,
+                "path": "inventory-physical-count",
+                "permission": "subject.almacen.inventory-physical-count.read",
+                "icon": "document"
+              }
+            ]
+          },
+          {
+            "id": "almacen.folder.menu-management-inventory-inbound",
+            "label": "Entradas",
+            "order": 30,
+            "children": [
+              {
+                "id": "almacen.inventory-reception",
+                "label": "Recepciones",
+                "pageId": "almacen.inventory-reception",
+                "order": 10,
+                "path": "inventory-reception",
+                "permission": "subject.almacen.inventory-reception.read",
+                "icon": "document"
+              },
+              {
+                "id": "almacen.inventory-cost-entry",
+                "label": "Entradas de costo",
+                "pageId": "almacen.inventory-cost-entry",
+                "order": 20,
+                "path": "inventory-cost-entry",
+                "permission": "subject.almacen.inventory-cost-entry.read",
+                "icon": "document"
+              }
+            ]
+          },
+          {
+            "id": "almacen.inventory-movement",
+            "label": "Movimientos de inventario",
+            "pageId": "almacen.inventory-movement",
+            "order": 40,
+            "path": "inventory-movement",
+            "permission": "subject.almacen.inventory-movement.read",
+            "icon": "document"
+          },
+          {
+            "id": "almacen.folder.menu-management-inventory-picking",
+            "label": "Surtido",
+            "order": 50,
+            "children": [
+              {
+                "id": "almacen.pedidos-surtir",
+                "label": "Por surtir",
+                "pageId": "almacen.pedidos-surtir",
+                "order": 10,
+                "path": "pedidos-surtir",
+                "permission": "subject.almacen.pedidos-surtir.read",
+                "icon": "document"
+              },
+              {
+                "id": "almacen.pedidos",
+                "label": "Pedidos (almacén)",
+                "pageId": "almacen.pedidos",
+                "order": 20,
+                "path": "pedidos",
+                "permission": "subject.almacen.pedidos.read",
+                "icon": "document"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "almacen.unit-of-measure",
+        "path": "unit-of-measure",
+        "permission": "subject.almacen.unit-of-measure.read"
+      },
+      {
+        "id": "almacen.products",
+        "path": "products",
+        "permission": "subject.almacen.products.read"
+      },
+      {
+        "id": "almacen.inventory-stock-quant",
+        "path": "inventory-stock-quant",
+        "permission": "subject.almacen.inventory-stock-quant.read"
+      },
+      {
+        "id": "almacen.inventory-internal-location",
+        "path": "inventory-internal-location",
+        "permission": "subject.almacen.inventory-internal-location.read"
+      },
+      {
+        "id": "almacen.inventory-physical-count",
+        "path": "inventory-physical-count",
+        "permission": "subject.almacen.inventory-physical-count.read"
+      },
+      {
+        "id": "almacen.inventory-cost-entry",
+        "path": "inventory-cost-entry",
+        "permission": "subject.almacen.inventory-cost-entry.read"
+      },
+      {
+        "id": "almacen.inventory-reception",
+        "path": "inventory-reception",
+        "permission": "subject.almacen.inventory-reception.read"
+      },
+      {
+        "id": "almacen.pedidos",
+        "path": "pedidos",
+        "permission": "subject.almacen.pedidos.read"
+      },
+      {
+        "id": "almacen.pedidos-surtir",
+        "path": "pedidos-surtir",
+        "permission": "subject.almacen.pedidos-surtir.read"
+      },
+      {
+        "id": "almacen.inventory-movement",
+        "path": "inventory-movement",
+        "permission": "subject.almacen.inventory-movement.read"
+      },
+      {
+        "id": "almacen.inventory-lot",
+        "path": "inventory-lot",
+        "permission": "subject.almacen.inventory-lot.read"
+      }
+    ],
+    "storage": {
+      "domain": "shared-nox-postgres",
+      "files": false
+    },
+    "resources": {
+      "unit-of-measure": "unit-of-measure",
+      "products": "products",
+      "inventory-stock-quant": "inventory-stock-quant",
+      "inventory-internal-location": "inventory-internal-location",
+      "inventory-physical-count": "inventory-physical-count",
+      "inventory-cost-entry": "inventory-cost-entry",
+      "inventory-reception": "inventory-reception",
+      "pedidos": "pedidos",
+      "pedidos-surtir": "pedidos-surtir",
+      "inventory-movement": "inventory-movement",
+      "inventory-lot": "inventory-lot"
+    }
+  }
+}

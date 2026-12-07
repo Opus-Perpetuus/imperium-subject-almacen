@@ -1,0 +1,15 @@
+{
+  "id": "subject-almacen.salud",
+  "ruta": "GET /health",
+  "esperado": "HTTP 200, `service: \"subject-almacen\"`, `ready: true`",
+  "muta": "no",
+  "via": "app :3201",
+  "status": 200,
+  "ms": 0,
+  "body": {
+    "status": "ok",
+    "service": "subject-almacen",
+    "ready": true,
+    "time": "2026-12-07T00:26:10.032Z"
+  }
+}
