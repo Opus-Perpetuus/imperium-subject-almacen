@@ -12,10 +12,12 @@ import { pedidos_surtir_module } from "./modules/pedidos-surtir/pedidos-surtir.r
 import { inventory_movement_module } from "./modules/inventory-movement/inventory-movement.routes.ts";
 import { inventory_lot_module } from "./modules/inventory-lot/inventory-lot.routes.ts";
 import { seed_demo } from "./seed.ts";
+import { CORONIUM_LOGO_ICON } from "./logo/coronium-logo.ts";
 
 export const SUBJECT = define_subject({
   id: "SUBJECT-almacen",
   name: "Almacén",
+  icon: CORONIUM_LOGO_ICON,
   version: pkg.version,
   image: `ghcr.io/opus-perpetuus/subject-almacen:${pkg.version}`,
   compat: { nox: ">=13.83.0", kit: "^13.0.0" },
