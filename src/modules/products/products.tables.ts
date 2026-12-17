@@ -49,6 +49,10 @@ export const products_tables: KirletTableDecl[] = [
       { name: "promociones", type: "json" },
       { name: "conversiones_unidad", type: "json" },
       { name: "kit_componentes", type: "json" },
+      { name: "lista_maquila", type: "json" },
+      { name: "peso_pieza_kg", type: "real" },
+      { name: "costo_maquila", type: "real" },
+      { name: "piezas_por_lote_peso", type: "real" },
     ],
     indexes: [
       { name: "idx_products_name", columns: ["name"] },
