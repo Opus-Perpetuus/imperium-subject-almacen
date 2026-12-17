@@ -24,34 +24,34 @@ function seed(model_id: string, field_name: string, options: StatusOption[]): St
 }
 
 export const RECEPTION_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "fas fa-hourglass-half" },
-  { value: "parcial", label: "Parcial", color: "#0dcaf0", icon: "fas fa-adjust" },
-  { value: "recibida", label: "Recibida", color: "#198754", icon: "fas fa-check-circle" },
-  { value: "cancelada", label: "Cancelada", color: "#dc3545", icon: "fas fa-ban" },
+  { value: "pendiente", label: "Pendiente", color: "#ffc107", icon: "hourglass-split" },
+  { value: "parcial", label: "Parcial", color: "#0dcaf0", icon: "circle-half" },
+  { value: "recibida", label: "Recibida", color: "#198754", icon: "check-circle" },
+  { value: "cancelada", label: "Cancelada", color: "#dc3545", icon: "ban" },
 ];
 
 export const PHYSICAL_COUNT_ESTADO_OPTIONS: StatusOption[] = [
-  { value: "borrador", label: "Borrador", color: "#ffc107", icon: "fas fa-file" },
-  { value: "contado", label: "Contado", color: "#0dcaf0", icon: "fas fa-clipboard-check" },
-  { value: "aplicado", label: "Aplicado", color: "#198754", icon: "fas fa-check" },
+  { value: "borrador", label: "Borrador", color: "#ffc107", icon: "file-earmark" },
+  { value: "contado", label: "Contado", color: "#0dcaf0", icon: "clipboard-check" },
+  { value: "aplicado", label: "Aplicado", color: "#198754", icon: "check" },
 ];
 
 export const MOVEMENT_TIPO_OPTIONS: StatusOption[] = [
-  { value: "recepcion_compra", label: "Recepción compra", color: "#198754", icon: "fas fa-dolly" },
-  { value: "apartado_logistica", label: "Apartado logística", color: "#0dcaf0", icon: "fas fa-box" },
-  { value: "liberacion_logistica", label: "Liberación logística", color: "#ffc107", icon: "fas fa-box-open" },
-  { value: "salida_entrega", label: "Salida entrega", color: "#0d6efd", icon: "fas fa-truck" },
-  { value: "transferencia_interna", label: "Transferencia interna", color: "#6c757d", icon: "fas fa-exchange-alt" },
-  { value: "ajuste_manual", label: "Ajuste manual", color: "#dc3545", icon: "fas fa-wrench" },
-  { value: "recepcion_devolucion", label: "Recepción devolución", color: "#0dcaf0", icon: "fas fa-undo" },
+  { value: "recepcion_compra", label: "Recepción compra", color: "#198754", icon: "truck-flatbed" },
+  { value: "apartado_logistica", label: "Apartado logística", color: "#0dcaf0", icon: "box" },
+  { value: "liberacion_logistica", label: "Liberación logística", color: "#ffc107", icon: "box-seam" },
+  { value: "salida_entrega", label: "Salida entrega", color: "#0d6efd", icon: "truck" },
+  { value: "transferencia_interna", label: "Transferencia interna", color: "#6c757d", icon: "arrow-left-right" },
+  { value: "ajuste_manual", label: "Ajuste manual", color: "#dc3545", icon: "wrench" },
+  { value: "recepcion_devolucion", label: "Recepción devolución", color: "#0dcaf0", icon: "arrow-counterclockwise" },
 ];
 
 export const LOCATION_TIPO_OPTIONS: StatusOption[] = [
-  { value: "almacen", label: "Almacén", color: "#198754", icon: "fas fa-warehouse" },
-  { value: "logistica", label: "Logística", color: "#0dcaf0", icon: "fas fa-truck-loading" },
-  { value: "transito", label: "Tránsito", color: "#ffc107", icon: "fas fa-shipping-fast" },
-  { value: "cliente", label: "Cliente", color: "#0d6efd", icon: "fas fa-user" },
-  { value: "ajuste", label: "Ajuste", color: "#dc3545", icon: "fas fa-sliders-h" },
+  { value: "almacen", label: "Almacén", color: "#198754", icon: "warehouse" },
+  { value: "logistica", label: "Logística", color: "#0dcaf0", icon: "truck-flatbed" },
+  { value: "transito", label: "Tránsito", color: "#ffc107", icon: "truck-phosphor" },
+  { value: "cliente", label: "Cliente", color: "#0d6efd", icon: "person" },
+  { value: "ajuste", label: "Ajuste", color: "#dc3545", icon: "sliders" },
 ];
 
 const S = "subject-almacen";
